@@ -91,5 +91,7 @@
     "UI_NEQ_options_panel_opacity": "Opacity ng panel (normal: 100)",
     "UI_NEQ_options_panel_opacity_tooltip": "Gaano kasolido ang background ng panel at ng aparador. 100 ay ganap na malabo; mas mababa ay ipinapakita ang laro sa likod.",
     "UI_NEQ_options_match_cleanui": "Itsura ng CleanUI",
-    "UI_NEQ_options_match_cleanui_tooltip": "Ginagamit ng panel at ng aparador ang sariling frame ng CleanUI at ang opacity ng background na pinili sa mga opsyon ng CleanUI, para tumugma sa inventory. Hindi ginagamit ang slider habang naka-on ito. Kailangan ang CleanUI."
+    "UI_NEQ_options_match_cleanui_tooltip": "Ginagamit ng panel at ng aparador ang sariling frame ng CleanUI at ang opacity ng background na pinili sa mga opsyon ng CleanUI, para tumugma sa inventory. Hindi ginagamit ang slider habang naka-on ito. Kailangan ang CleanUI.",
+    "UI_NEQ_options_show_key_rings": "Laging ipakita ang key ring",
+    "UI_NEQ_options_show_key_rings_tooltip": "Nananatili ang mga key ring sa listahan ng inventory kahit nakatago ang mga suot na gamit."
 }

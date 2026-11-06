@@ -92,4 +92,6 @@ UI_FI = {
 	UI_NEQ_options_panel_opacity_tooltip = "Kuinka umpinainen paneelin ja vaatekaapin tausta on. 100 on täysin peittävä; pienempi päästää pelin näkymään läpi.",
 	UI_NEQ_options_match_cleanui = "CleanUI:n ulkoasu",
 	UI_NEQ_options_match_cleanui_tooltip = "Paneeli ja vaatekaappi käyttävät CleanUI:n omaa kehystä ja CleanUI:n asetuksissa valittua taustan peittävyyttä, jotta ne sopivat tavaraluetteloon. Liukusäädintä ei käytetä, kun tämä on päällä. Vaatii CleanUI:n.",
+	UI_NEQ_options_show_key_rings = "Näytä avainrenkaat aina",
+	UI_NEQ_options_show_key_rings_tooltip = "Avainrenkaat pysyvät tavaraluettelossa, vaikka varustetut esineet on piilotettu.",
 }

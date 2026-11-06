@@ -92,4 +92,6 @@ UI_TR = {
 	UI_NEQ_options_panel_opacity_tooltip = "Panelin ve gardırobun arka planının ne kadar dolu olduğu. 100 tamamen opaktır; daha düşük değer oyunu arkasından gösterir.",
 	UI_NEQ_options_match_cleanui = "CleanUI görünümü",
 	UI_NEQ_options_match_cleanui_tooltip = "Panel ve gardırop, envanterle uyumlu olmaları için CleanUI'nin kendi çerçevesini ve CleanUI seçeneklerinde belirlenen arka plan opaklığını kullanır. Açıkken opaklık kaydırıcısı kullanılmaz. CleanUI gerekir.",
+	UI_NEQ_options_show_key_rings = "Anahtarlıkları her zaman göster",
+	UI_NEQ_options_show_key_rings_tooltip = "Kuşanılmış eşyalar gizliyken bile anahtarlıklar envanter listesinde kalır.",
 }

@@ -92,4 +92,6 @@ UI_DA = {
 	UI_NEQ_options_panel_opacity_tooltip = "Hvor tæt baggrunden i panelet og garderoben er. 100 er helt uigennemsigtig; lavere lader spillet skinne igennem.",
 	UI_NEQ_options_match_cleanui = "Se ud som CleanUI",
 	UI_NEQ_options_match_cleanui_tooltip = "Panelet og garderoben bruger CleanUI's egen ramme og den baggrundsdækkevne, der er valgt i CleanUI's indstillinger, så de passer til inventaret. Skyderen bruges ikke, mens dette er slået til. Kræver CleanUI.",
+	UI_NEQ_options_show_key_rings = "Vis altid nøgleringe",
+	UI_NEQ_options_show_key_rings_tooltip = "Nøgleringe bliver i inventarlisten, selv når udstyrede genstande er skjult.",
 }

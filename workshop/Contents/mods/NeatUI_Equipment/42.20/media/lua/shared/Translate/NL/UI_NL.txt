@@ -92,4 +92,6 @@ UI_NL = {
 	UI_NEQ_options_panel_opacity_tooltip = "Hoe vol de achtergrond van het paneel en de kledingkast is. 100 is volledig dekkend; lager laat het spel doorschijnen.",
 	UI_NEQ_options_match_cleanui = "Uiterlijk van CleanUI",
 	UI_NEQ_options_match_cleanui_tooltip = "Het paneel en de kledingkast gebruiken het kader van CleanUI en de achtergronddekking uit de opties van CleanUI, zodat ze bij de inventaris passen. De schuifregelaar wordt dan niet gebruikt. Vereist CleanUI.",
+	UI_NEQ_options_show_key_rings = "Sleutelbossen altijd tonen",
+	UI_NEQ_options_show_key_rings_tooltip = "Sleutelbossen blijven in de inventarislijst, ook als uitgeruste voorwerpen verborgen zijn.",
 }

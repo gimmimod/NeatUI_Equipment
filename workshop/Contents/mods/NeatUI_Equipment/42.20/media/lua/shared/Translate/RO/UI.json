@@ -91,5 +91,7 @@
     "UI_NEQ_options_panel_opacity": "Opacitatea panoului (normal: 100)",
     "UI_NEQ_options_panel_opacity_tooltip": "Cât de plin este fundalul panoului și al garderobei. 100 este complet opac; mai puțin lasă jocul să se vadă prin el.",
     "UI_NEQ_options_match_cleanui": "Aspect ca CleanUI",
-    "UI_NEQ_options_match_cleanui_tooltip": "Panoul și garderoba folosesc rama CleanUI și opacitatea fundalului aleasă în opțiunile CleanUI, ca să se potrivească cu inventarul. Cât timp e activ, glisorul de opacitate nu se folosește. Necesită CleanUI."
+    "UI_NEQ_options_match_cleanui_tooltip": "Panoul și garderoba folosesc rama CleanUI și opacitatea fundalului aleasă în opțiunile CleanUI, ca să se potrivească cu inventarul. Cât timp e activ, glisorul de opacitate nu se folosește. Necesită CleanUI.",
+    "UI_NEQ_options_show_key_rings": "Arată mereu inelele de chei",
+    "UI_NEQ_options_show_key_rings_tooltip": "Inelele de chei rămân în lista inventarului chiar și când obiectele echipate sunt ascunse."
 }

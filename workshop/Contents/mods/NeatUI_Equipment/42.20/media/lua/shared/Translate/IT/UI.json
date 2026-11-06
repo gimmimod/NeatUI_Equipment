@@ -91,5 +91,7 @@
     "UI_NEQ_options_panel_opacity": "Opacità del pannello (normale: 100)",
     "UI_NEQ_options_panel_opacity_tooltip": "Quanto è pieno il fondo del pannello e del guardaroba. 100 è del tutto opaco; meno lascia vedere il gioco attraverso.",
     "UI_NEQ_options_match_cleanui": "Aspetto di CleanUI",
-    "UI_NEQ_options_match_cleanui_tooltip": "Il pannello e il guardaroba usano la cornice di CleanUI e l'opacità del fondo scelta nelle opzioni di CleanUI, così sono uguali all'inventario. Finché è attiva, il cursore dell'opacità non si usa. Serve CleanUI."
+    "UI_NEQ_options_match_cleanui_tooltip": "Il pannello e il guardaroba usano la cornice di CleanUI e l'opacità del fondo scelta nelle opzioni di CleanUI, così sono uguali all'inventario. Finché è attiva, il cursore dell'opacità non si usa. Serve CleanUI.",
+    "UI_NEQ_options_show_key_rings": "Mostra sempre i portachiavi",
+    "UI_NEQ_options_show_key_rings_tooltip": "I portachiavi restano nella lista dell'inventario anche quando gli oggetti equipaggiati sono nascosti."
 }

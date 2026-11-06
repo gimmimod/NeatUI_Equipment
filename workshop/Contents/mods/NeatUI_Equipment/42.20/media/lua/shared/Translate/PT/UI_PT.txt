@@ -92,4 +92,6 @@ UI_PT = {
 	UI_NEQ_options_panel_opacity_tooltip = "O quão sólido é o fundo do painel e do guarda-roupa. 100 é totalmente opaco; menos deixa ver o jogo através.",
 	UI_NEQ_options_match_cleanui = "Aspeto do CleanUI",
 	UI_NEQ_options_match_cleanui_tooltip = "O painel e o guarda-roupa usam a moldura do CleanUI e a opacidade de fundo escolhida nas opções do CleanUI, para combinarem com o inventário. Enquanto estiver ativo, o controlo de opacidade não é usado. Requer o CleanUI.",
+	UI_NEQ_options_show_key_rings = "Mostrar sempre os porta-chaves",
+	UI_NEQ_options_show_key_rings_tooltip = "Os porta-chaves ficam na lista do inventário mesmo quando os objetos equipados estão ocultos.",
 }

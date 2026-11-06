@@ -91,5 +91,7 @@
     "UI_NEQ_options_panel_opacity": "パネルの不透明度（標準：100）",
     "UI_NEQ_options_panel_opacity_tooltip": "パネルとワードローブの背景の不透明さ。100で完全に不透明、低いほどゲーム画面が透けて見えます。",
     "UI_NEQ_options_match_cleanui": "CleanUIと同じ見た目",
-    "UI_NEQ_options_match_cleanui_tooltip": "パネルとワードローブがCleanUI自身の枠と、CleanUIのオプションで選んだ背景の不透明度を使い、インベントリとそろいます。オンの間は不透明度スライダーは使われません。CleanUIが必要です。"
+    "UI_NEQ_options_match_cleanui_tooltip": "パネルとワードローブがCleanUI自身の枠と、CleanUIのオプションで選んだ背景の不透明度を使い、インベントリとそろいます。オンの間は不透明度スライダーは使われません。CleanUIが必要です。",
+    "UI_NEQ_options_show_key_rings": "キーリングを常に表示",
+    "UI_NEQ_options_show_key_rings_tooltip": "装備中のアイテムを隠していても、キーリングはインベントリの一覧に残ります。"
 }

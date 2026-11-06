@@ -91,5 +91,7 @@
     "UI_NEQ_options_panel_opacity": "面板不透明度（正常：100）",
     "UI_NEQ_options_panel_opacity_tooltip": "面板和衣柜背景的不透明程度。100 为完全不透明；数值越低越能看见背后的游戏。",
     "UI_NEQ_options_match_cleanui": "外观与 CleanUI 一致",
-    "UI_NEQ_options_match_cleanui_tooltip": "面板和衣柜使用 CleanUI 自己的边框，以及 CleanUI 选项中设置的背景不透明度，与物品栏一致。开启时不使用不透明度滑块。需要 CleanUI。"
+    "UI_NEQ_options_match_cleanui_tooltip": "面板和衣柜使用 CleanUI 自己的边框，以及 CleanUI 选项中设置的背景不透明度，与物品栏一致。开启时不使用不透明度滑块。需要 CleanUI。",
+    "UI_NEQ_options_show_key_rings": "始终显示钥匙圈",
+    "UI_NEQ_options_show_key_rings_tooltip": "即使隐藏已装备物品，钥匙圈仍留在物品栏列表中。"
 }

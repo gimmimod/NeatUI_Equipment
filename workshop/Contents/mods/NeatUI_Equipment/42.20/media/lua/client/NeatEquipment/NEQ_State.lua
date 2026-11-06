@@ -201,6 +201,17 @@ function S:setWardrobeNoHotbar(exclude)
     self.wardrobeNoHotbar = exclude == true
 end
 
+--- I portachiavi restano nella lista dell'inventario anche con l'occhio
+--- acceso. Spenta di serie: l'occhio nasconde tutta la sezione degli
+--- equipaggiati, dove il gioco mette anche i portachiavi. Cambiandola si
+--- rifa' la lista subito, come quando si preme l'occhio.
+function S:setShowKeyRings(show)
+    show = show == true
+    if self.showKeyRings == show then return end
+    self.showKeyRings = show
+    notify(self._hideEqListeners, self.hideEquipped)
+end
+
 --- Con questa attiva il pannello resta arrotolato e si srotola solo quando il
 --- puntatore gli passa sopra, come fa una barra laterale. Il pannello sa gia'
 --- dove sarebbe anche da chiuso, quindi la zona sensibile e' esattamente il
@@ -315,6 +326,7 @@ S.lockPanel           = false
 -- options have been read, and the two must say the same thing.
 S.wardrobeSwapContainers = true
 S.wardrobeNoHotbar    = false
+S.showKeyRings        = false
 S.hideBagButton       = false
 S.showOnHover         = false
 S.followInventoryKey  = false

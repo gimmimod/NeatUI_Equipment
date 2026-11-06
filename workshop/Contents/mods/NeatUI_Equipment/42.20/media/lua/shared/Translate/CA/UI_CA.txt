@@ -92,4 +92,6 @@ UI_CA = {
 	UI_NEQ_options_panel_opacity_tooltip = "Com de sòlid és el fons del panell i de l'armari. 100 és del tot opac; menys deixa veure el joc a través.",
 	UI_NEQ_options_match_cleanui = "Aspecte de CleanUI",
 	UI_NEQ_options_match_cleanui_tooltip = "El panell i l'armari fan servir el marc de CleanUI i l'opacitat de fons triada a les opcions de CleanUI, perquè facin joc amb l'inventari. Mentre està activat, el control d'opacitat no s'usa. Cal CleanUI.",
+	UI_NEQ_options_show_key_rings = "Mostra sempre els clauers",
+	UI_NEQ_options_show_key_rings_tooltip = "Els clauers es queden a la llista de l'inventari encara que els objectes equipats estiguin amagats.",
 }

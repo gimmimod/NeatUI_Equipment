@@ -91,5 +91,7 @@
     "UI_NEQ_options_panel_opacity": "ความทึบของแผง (ปกติ: 100)",
     "UI_NEQ_options_panel_opacity_tooltip": "พื้นหลังของแผงและตู้เสื้อผ้าทึบแค่ไหน 100 คือทึบทั้งหมด ค่าน้อยลงจะมองเห็นเกมทะลุผ่าน",
     "UI_NEQ_options_match_cleanui": "หน้าตาแบบ CleanUI",
-    "UI_NEQ_options_match_cleanui_tooltip": "แผงและตู้เสื้อผ้าใช้กรอบของ CleanUI และความทึบพื้นหลังที่เลือกในตัวเลือกของ CleanUI ให้เข้ากับช่องเก็บของ ขณะเปิดอยู่จะไม่ใช้แถบเลื่อนความทึบ ต้องมี CleanUI"
+    "UI_NEQ_options_match_cleanui_tooltip": "แผงและตู้เสื้อผ้าใช้กรอบของ CleanUI และความทึบพื้นหลังที่เลือกในตัวเลือกของ CleanUI ให้เข้ากับช่องเก็บของ ขณะเปิดอยู่จะไม่ใช้แถบเลื่อนความทึบ ต้องมี CleanUI",
+    "UI_NEQ_options_show_key_rings": "แสดงพวงกุญแจเสมอ",
+    "UI_NEQ_options_show_key_rings_tooltip": "พวงกุญแจยังอยู่ในรายการช่องเก็บของ แม้จะซ่อนของที่สวมใส่อยู่"
 }

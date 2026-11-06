@@ -91,5 +91,7 @@
     "UI_NEQ_options_panel_opacity": "Opacidad del panel (normal: 100)",
     "UI_NEQ_options_panel_opacity_tooltip": "Lo sólido que es el fondo del panel y del armario. 100 es totalmente opaco; menos deja ver el juego a través.",
     "UI_NEQ_options_match_cleanui": "Aspecto de CleanUI",
-    "UI_NEQ_options_match_cleanui_tooltip": "El panel y el armario usan el marco de CleanUI y la opacidad de fondo elegida en las opciones de CleanUI, para que combinen con el inventario. Mientras está activado no se usa el control de opacidad. Requiere CleanUI."
+    "UI_NEQ_options_match_cleanui_tooltip": "El panel y el armario usan el marco de CleanUI y la opacidad de fondo elegida en las opciones de CleanUI, para que combinen con el inventario. Mientras está activado no se usa el control de opacidad. Requiere CleanUI.",
+    "UI_NEQ_options_show_key_rings": "Mostrar siempre los llaveros",
+    "UI_NEQ_options_show_key_rings_tooltip": "Los llaveros se quedan en la lista del inventario aunque los objetos equipados estén ocultos."
 }

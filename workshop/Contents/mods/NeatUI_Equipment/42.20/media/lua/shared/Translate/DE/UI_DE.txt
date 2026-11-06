@@ -92,4 +92,6 @@ UI_DE = {
 	UI_NEQ_options_panel_opacity_tooltip = "Wie deckend der Hintergrund von Panel und Kleiderschrank ist. 100 ist völlig deckend; weniger lässt das Spiel durchscheinen.",
 	UI_NEQ_options_match_cleanui = "Aussehen wie CleanUI",
 	UI_NEQ_options_match_cleanui_tooltip = "Panel und Kleiderschrank verwenden den Rahmen von CleanUI und die in den CleanUI-Optionen gewählte Hintergrund-Deckkraft, damit sie zum Inventar passen. Der Deckkraft-Regler wird dann nicht genutzt. Benötigt CleanUI.",
+	UI_NEQ_options_show_key_rings = "Schlüsselringe immer zeigen",
+	UI_NEQ_options_show_key_rings_tooltip = "Schlüsselringe bleiben in der Inventarliste, auch wenn ausgerüstete Gegenstände ausgeblendet sind.",
 }

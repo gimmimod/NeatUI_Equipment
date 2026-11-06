@@ -91,5 +91,7 @@
     "UI_NEQ_options_panel_opacity": "Krycie panelu (zwykłe: 100)",
     "UI_NEQ_options_panel_opacity_tooltip": "Jak pełne jest tło panelu i garderoby. 100 to całkowite krycie; mniej pozwala prześwitywać grze.",
     "UI_NEQ_options_match_cleanui": "Wygląd jak CleanUI",
-    "UI_NEQ_options_match_cleanui_tooltip": "Panel i garderoba używają ramki CleanUI i krycia tła wybranego w opcjach CleanUI, aby pasowały do ekwipunku. Gdy to jest włączone, suwak krycia nie jest używany. Wymaga CleanUI."
+    "UI_NEQ_options_match_cleanui_tooltip": "Panel i garderoba używają ramki CleanUI i krycia tła wybranego w opcjach CleanUI, aby pasowały do ekwipunku. Gdy to jest włączone, suwak krycia nie jest używany. Wymaga CleanUI.",
+    "UI_NEQ_options_show_key_rings": "Zawsze pokazuj breloki na klucze",
+    "UI_NEQ_options_show_key_rings_tooltip": "Breloki na klucze zostają na liście ekwipunku, nawet gdy założone przedmioty są ukryte."
 }

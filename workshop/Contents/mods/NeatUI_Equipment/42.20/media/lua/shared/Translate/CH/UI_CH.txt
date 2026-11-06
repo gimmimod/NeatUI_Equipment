@@ -92,4 +92,6 @@ UI_CH = {
 	UI_NEQ_options_panel_opacity_tooltip = "面板與衣櫃背景的不透明程度。100 為完全不透明；數值越低越能看見背後的遊戲。",
 	UI_NEQ_options_match_cleanui = "外觀與 CleanUI 一致",
 	UI_NEQ_options_match_cleanui_tooltip = "面板與衣櫃使用 CleanUI 自己的外框，以及 CleanUI 選項中設定的背景不透明度，與物品欄一致。開啟時不使用不透明度滑桿。需要 CleanUI。",
+	UI_NEQ_options_show_key_rings = "總是顯示鑰匙圈",
+	UI_NEQ_options_show_key_rings_tooltip = "即使隱藏已裝備物品，鑰匙圈仍留在物品欄清單中。",
 }

@@ -40,6 +40,10 @@ local hideEquippedBox = options:addTickBox("HIDE_EQUIPPED_ITEMS",
     Style.tr("UI_NEQ_options_hide_equipped", "Hide equipped items"), false,
     Style.tr("UI_NEQ_options_hide_equipped_tooltip", "Removes the whole equipped section, header row included, from the inventory list."))
 
+options:addTickBox("SHOW_KEY_RINGS",
+    Style.tr("UI_NEQ_options_show_key_rings", "Always show key rings"), false,
+    Style.tr("UI_NEQ_options_show_key_rings_tooltip", "Key rings stay in the inventory list even while equipped items are hidden."))
+
 options:addTickBox("HIDE_HOTBAR",
     Style.tr("UI_NEQ_options_hide_hotbar", "Hide the hotbar section"), false,
     Style.tr("UI_NEQ_options_hide_hotbar_tooltip", "Hides the hotbar attachment slots at the bottom of the panel."))
@@ -143,6 +147,7 @@ function options:apply()
     local off = self:getOption("DISABLE_MOD"):getValue() == true
     State:setHideEquipped(self:getOption("HIDE_EQUIPPED_ITEMS"):getValue() and not off, false)
     State:setHideHotbar(self:getOption("HIDE_HOTBAR"):getValue())
+    State:setShowKeyRings(self:getOption("SHOW_KEY_RINGS"):getValue())
     State:setLockPanel(self:getOption("LOCK_PANEL"):getValue())
     State:setShowOnHover(self:getOption("SHOW_ON_HOVER"):getValue())
     State:setFollowInventoryKey(self:getOption("FOLLOW_INVENTORY"):getValue())

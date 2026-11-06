@@ -160,9 +160,10 @@ end
 
 --- Un portachiavi: vanilla lo mette fra gli "equipaggiati" anche se non e'
 --- addosso a nessuno (ISInventoryPane:refreshContainer, "keyring:"), solo per
---- tenerlo in cima alla lista. Il pannello Equipment non lo mostra, quindi
---- toglierlo dall'inventario voleva dire non trovarlo piu' da nessuna parte:
---- con l'occhio acceso le chiavi sparivano.
+--- tenerlo in cima alla lista. L'occhio nasconde quella sezione intera,
+--- portachiavi compresi: e' la scelta di serie (la 1.0.1 li lasciava sempre
+--- in lista, e all'utente non piaceva). Chi li vuole sempre a portata li
+--- tiene con l'opzione "Mostra sempre i portachiavi" (State.showKeyRings).
 local function isKeyRingRow(entry)
     local item = entry.items and entry.items[1]
     if not item then return false end
@@ -192,10 +193,10 @@ local function buildFilteredList(itemslist, playerNum)
     for _, entry in ipairs(itemslist) do
         -- Le etichette della lista restano come prima linea: quando ci sono
         -- sono giuste, e costano un confronto - tranne `equipped` su un
-        -- portachiavi (isKeyRingRow). Il separatore e' l'intestazione
-        -- "Equipped items" di CleanUI.
+        -- portachiavi quando l'opzione li vuole in lista (isKeyRingRow). Il
+        -- separatore e' l'intestazione "Equipped items" di CleanUI.
         local hide = entry and (entry.type == "separator"
-            or (entry.equipped == true and not isKeyRingRow(entry))
+            or (entry.equipped == true and not (State.showKeyRings and isKeyRingRow(entry)))
             or entry.inHotbar == true
             or entryIsAllEquipped(entry, equipped))
 

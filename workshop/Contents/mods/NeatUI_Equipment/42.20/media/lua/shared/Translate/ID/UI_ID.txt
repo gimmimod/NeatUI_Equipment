@@ -92,4 +92,6 @@ UI_ID = {
 	UI_NEQ_options_panel_opacity_tooltip = "Seberapa padat latar panel dan lemari. 100 sepenuhnya buram; lebih rendah membuat permainan terlihat menembus.",
 	UI_NEQ_options_match_cleanui = "Tampilan seperti CleanUI",
 	UI_NEQ_options_match_cleanui_tooltip = "Panel dan lemari memakai bingkai CleanUI dan opasitas latar yang dipilih di opsi CleanUI, agar serasi dengan inventaris. Penggeser opasitas tidak dipakai selama ini aktif. Membutuhkan CleanUI.",
+	UI_NEQ_options_show_key_rings = "Selalu tampilkan gantungan kunci",
+	UI_NEQ_options_show_key_rings_tooltip = "Gantungan kunci tetap ada di daftar inventaris meski barang yang dipakai disembunyikan.",
 }

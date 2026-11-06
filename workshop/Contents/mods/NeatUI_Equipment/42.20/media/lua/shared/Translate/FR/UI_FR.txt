@@ -92,4 +92,6 @@ UI_FR = {
 	UI_NEQ_options_panel_opacity_tooltip = "L'opacité du fond du panneau et de la garde-robe. 100 est totalement opaque ; moins laisse voir le jeu au travers.",
 	UI_NEQ_options_match_cleanui = "Apparence CleanUI",
 	UI_NEQ_options_match_cleanui_tooltip = "Le panneau et la garde-robe utilisent le cadre de CleanUI et l'opacité de fond choisie dans les options de CleanUI, pour s'accorder à l'inventaire. Le curseur d'opacité n'est pas utilisé tant que c'est activé. Nécessite CleanUI.",
+	UI_NEQ_options_show_key_rings = "Toujours afficher les porte-clés",
+	UI_NEQ_options_show_key_rings_tooltip = "Les porte-clés restent dans la liste de l'inventaire même quand les objets équipés sont masqués.",
 }

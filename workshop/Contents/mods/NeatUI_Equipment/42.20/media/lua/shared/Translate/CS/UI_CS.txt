@@ -92,4 +92,6 @@ UI_CS = {
 	UI_NEQ_options_panel_opacity_tooltip = "Jak plné je pozadí panelu a šatníku. 100 je zcela neprůhledné; nižší hodnota nechá prosvítat hru.",
 	UI_NEQ_options_match_cleanui = "Vzhled jako CleanUI",
 	UI_NEQ_options_match_cleanui_tooltip = "Panel a šatník použijí rám CleanUI a neprůhlednost pozadí nastavenou v možnostech CleanUI, aby ladily s inventářem. Když je zapnuto, posuvník neprůhlednosti se nepoužívá. Vyžaduje CleanUI.",
+	UI_NEQ_options_show_key_rings = "Vždy zobrazovat svazky klíčů",
+	UI_NEQ_options_show_key_rings_tooltip = "Svazky klíčů zůstanou v seznamu inventáře, i když jsou vybavené předměty skryté.",
 }

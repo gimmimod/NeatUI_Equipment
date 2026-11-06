@@ -91,5 +91,7 @@
     "UI_NEQ_options_panel_opacity": "Panelets dekkevne (normal: 100)",
     "UI_NEQ_options_panel_opacity_tooltip": "Hvor tett bakgrunnen i panelet og garderoben er. 100 er helt ugjennomsiktig; lavere lar spillet skinne gjennom.",
     "UI_NEQ_options_match_cleanui": "Se ut som CleanUI",
-    "UI_NEQ_options_match_cleanui_tooltip": "Panelet og garderoben bruker CleanUIs egen ramme og bakgrunnsdekkevnen valgt i CleanUIs innstillinger, så de passer til inventaret. Glidebryteren brukes ikke mens dette er på. Krever CleanUI."
+    "UI_NEQ_options_match_cleanui_tooltip": "Panelet og garderoben bruker CleanUIs egen ramme og bakgrunnsdekkevnen valgt i CleanUIs innstillinger, så de passer til inventaret. Glidebryteren brukes ikke mens dette er på. Krever CleanUI.",
+    "UI_NEQ_options_show_key_rings": "Vis alltid nøkkelringer",
+    "UI_NEQ_options_show_key_rings_tooltip": "Nøkkelringer blir værende i inventarlisten selv når utstyrte gjenstander er skjult."
 }

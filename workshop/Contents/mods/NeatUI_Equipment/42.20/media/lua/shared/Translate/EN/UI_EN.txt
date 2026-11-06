@@ -92,4 +92,6 @@ UI_EN = {
 	UI_NEQ_options_panel_opacity_tooltip = "How solid the background of the panel and the wardrobe is. 100 is fully opaque; lower lets the game show through.",
 	UI_NEQ_options_match_cleanui = "Look like CleanUI",
 	UI_NEQ_options_match_cleanui_tooltip = "The panel and the wardrobe use CleanUI's own frame and the background opacity set in CleanUI's options, so they match the inventory. The opacity slider is not used while this is on. Needs CleanUI.",
+	UI_NEQ_options_show_key_rings = "Always show key rings",
+	UI_NEQ_options_show_key_rings_tooltip = "Key rings stay in the inventory list even while equipped items are hidden.",
 }
